@@ -82,6 +82,10 @@ export default function Footer() {
         <span>© 2026 JKP Jewellers. All rights reserved.</span>
         <span>Privacy · Terms · Shipping</span>
       </div>
+      <p className="max-w-[1400px] mx-auto mt-3 font-sans text-[11px] text-cream/40 text-center sm:text-left">
+        Developed by Clicxedge and Secured by{" "}
+        <a href="https://exceloncybersolutions.co.in" target="_blank" rel="noopener" className="hover:underline">Excelon Cyber Solutions</a>
+      </p>
     </footer>
   );
 }
